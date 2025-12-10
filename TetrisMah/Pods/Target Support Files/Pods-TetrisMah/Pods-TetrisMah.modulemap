@@ -1,0 +1,6 @@
+framework module Pods_TetrisMah {
+  umbrella header "Pods-TetrisMah-umbrella.h"
+
+  export *
+  module * { export * }
+}
